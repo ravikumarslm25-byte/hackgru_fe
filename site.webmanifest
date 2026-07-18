@@ -1,0 +1,14 @@
+{
+  "name": "HackGRU — Build Skills That Launch Careers",
+  "short_name": "HackGRU",
+  "description": "India's skill development platform — live training, SSAT assessment and placement support.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#08060f",
+  "theme_color": "#08060f",
+  "icons": [
+    { "src": "/brand/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/brand/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/brand/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "maskable" }
+  ]
+}
